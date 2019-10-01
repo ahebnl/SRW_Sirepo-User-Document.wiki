@@ -3,6 +3,8 @@ Toroidal mirrors are focusing devices having two different radii whose axes are 
 
 ## Geometry
 In the local frame of the mirror, tangential direction is X, sagittal direction is Y, mirror normal is along Z.
+
+In the "Sirepo_Toroid Mirror_Geometry" field, "Tangential" and "Sagittal" is related to the toroid mirror, "Horizontal" and "Vertical" is related to the frame of the incident photon beam.
 ### Tangential plane: 
 * Radius [m]: tangential (major) radius [m]
 * Size [m]: size in tangential direction [m]
@@ -25,4 +27,8 @@ The mirror orientation is defined in the frame of the incident photon beam.
 * vertical coordinate of the toroid mirror's central tangential vector (eg. cos(90 degree))
 
 ![toroid orientation](https://github.com/ahebnl/SRW_Sirepo-User-Document/blob/master/toroid_2.PNG)
+
+## Height Profile
+Orientation of Reflection Plane: orientation of the reflection (deflection) plane; can be 'x' or 'y'.
+![toroid height profile](https://github.com/ahebnl/SRW_Sirepo-User-Document/blob/master/toroid_3.PNG)
 
