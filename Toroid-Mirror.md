@@ -29,6 +29,7 @@ The mirror orientation is defined in the frame of the incident photon beam.
 ![toroid orientation](https://github.com/ahebnl/SRW_Sirepo-User-Document/blob/master/toroid_2.PNG)
 
 ## Height Profile
-Orientation of Reflection Plane: orientation of the reflection (deflection) plane; can be 'x' or 'y'.
+Orientation of Reflection Plane: the orientation of the reflection (deflection) plane in the frame of the incident photon beam. It can be 'x' or 'y'.
+
 ![toroid height profile](https://github.com/ahebnl/SRW_Sirepo-User-Document/blob/master/toroid_3.PNG)
 
