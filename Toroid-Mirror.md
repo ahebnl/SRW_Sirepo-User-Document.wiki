@@ -14,14 +14,15 @@ In the local frame of the mirror, tangential direction is X, sagittal direction 
 ## Orientation
 The mirror orientation is defined in the frame of the incident photon beam.
 ### Grazing Angle
-* Grazing Angle [mrad]: the angle between input optical axis and mirror/grating plane
+* Grazing Angle [mrad]: the angle between input optical axis and mirror/grating plane. In this example, the grazing angle is theta=19.635[mrad].
 ### Coordinates of Central Normal Vector
-* horizontal coordinate of central normal vector
-* vertical coordinate of central normal vector
-* longitudinal coordinate of central normal vector
+* horizontal coordinate of the toroid mirror's central normal vector (eg. cos(theta))
+* vertical coordinate of the toroid mirror's central normal vector (eg. cos(90 degree))
+* longitudinal coordinate of the toroid mirror's central normal vector (eg. cos(theta + 90 degree))
+
 ### Coordinates of Central Tangential Vector
-* horizontal coordinate of central tangential vector
-* vertical coordinate of central tangential vector
+* horizontal coordinate of the toroid mirror's central tangential vector (eg. cos(90 degree - theta))
+* vertical coordinate of the toroid mirror's central tangential vector (eg. cos(90 degree))
 
 ![toroid orientation](https://github.com/ahebnl/SRW_Sirepo-User-Document/blob/master/toroid_2.PNG)
 
