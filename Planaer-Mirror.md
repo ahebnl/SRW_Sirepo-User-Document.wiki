@@ -1,7 +1,7 @@
 ## Planaer Mirror
 ### Orientation
-The orientation of the planaer mirror is defined by "Orientation of Reflection Plane" and "Grazing Angle" in the frame of the incident photon beam (We apply "Right-handed coordinates" to define XYZ, +Z is the direction of the incident photon beam ).
-* Orientation of Reflection Plane: "Horizontal" means +X direction, "Vertical" means +Y direction in the frame of the incident photon beam.
+The orientation of the planaer mirror is defined by "Orientation of Reflection Plane" and "Grazing Angle" in the frame of the incident photon beam.
+* Orientation of Reflection Plane: "Horizontal" and "Vertical" are in the lab frame.
 * Grazing Angle [mrad]: the angle between input optical axis and mirror/grating plane.
 ### Geometry
 * Horizontal Transverse Size [mm]: horizontal transverse size of the output transmission optical element.
